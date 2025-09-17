@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/practice-app/static/css/main.e6c13ad2.css",
+    "main.js": "/practice-app/static/js/main.88663e8a.js",
+    "static/js/453.15f02538.chunk.js": "/practice-app/static/js/453.15f02538.chunk.js",
+    "index.html": "/practice-app/index.html",
+    "main.e6c13ad2.css.map": "/practice-app/static/css/main.e6c13ad2.css.map",
+    "main.88663e8a.js.map": "/practice-app/static/js/main.88663e8a.js.map",
+    "453.15f02538.chunk.js.map": "/practice-app/static/js/453.15f02538.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.88663e8a.js"
+  ]
+}
